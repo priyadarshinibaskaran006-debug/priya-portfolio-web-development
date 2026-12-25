@@ -1,0 +1,13 @@
+body.dark {
+  --bg: #182822; --panel: #233a30; --text: #f4f1e7;
+  --muted: #b7c9bc; --accent: #b6e3c5; --line: #4b6558;
+  --button-text: #173527;
+}
+#themeToggle { margin-left: auto; }
+#emailFeedback { margin: 0; font-weight: 700; }
+#emailFeedback.error { color: #a22334; }
+body.dark #emailFeedback.error { color: #ffb4bc; }
+#emailFeedback.success { color: var(--accent); }
+#backTop { position: fixed; bottom: 18px; right: 18px; box-shadow: 0 2px 12px #0003; }
+#backTop[hidden] { display: none; }
+footer { padding-bottom: 64px; }
